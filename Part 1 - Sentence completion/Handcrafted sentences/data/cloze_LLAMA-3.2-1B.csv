@@ -1,0 +1,31 @@
+C_ID,model,neut,mir,top_token_neut,top_token_p_neut,entropy_neut,top_token_mir,top_token_p_mir,top_token_p_neut_mir,entropy_mir,is_neut_mir
+C001,meta-llama/Llama-3.2-1B,"Yesterday, the bride wore a white","Surprisingly, the bride wore a white", dress,0.17007995,6.5366645, dress,0.33341938,0.33341938,5.606017,True
+C002,meta-llama/Llama-3.2-1B,"Yesterday, the gardener poured water on the","Surprisingly, the gardener poured water on the", plants,0.07212947,8.980304, plants,0.08947754,0.08947754,9.29833,True
+C003,meta-llama/Llama-3.2-1B,"Yesterday, the thief smashed the window with a","Surprisingly, the thief smashed the window with a", hammer,0.1933706,5.2853003, hammer,0.18574259,0.18574259,6.23788,True
+C004,meta-llama/Llama-3.2-1B,"Yesterday, the soccer players kicked the ball towards the","Surprisingly, the soccer players kicked the ball towards the", goal,0.3397306,7.08444, goal,0.25268257,0.25268257,7.7053595,True
+C005,meta-llama/Llama-3.2-1B,"Yesterday, the old king wore a","Surprisingly, the old king wore a", new,0.17735383,7.26757, crown,0.06354695,0.056963116,8.948665,False
+C006,meta-llama/Llama-3.2-1B,"Yesterday, the veteran cook added a little salt to the","Surprisingly, the veteran cook added a little salt to the", mix,0.054074414,9.803195, dish,0.059270594,0.042029142,8.528025,False
+C007,meta-llama/Llama-3.2-1B,"Yesterday, Paul cut the cake with a","Surprisingly, Paul cut the cake with a", knife,0.0670916,8.5554695, knife,0.21232583,0.21232583,7.434965,True
+C008,meta-llama/Llama-3.2-1B,"Yesterday, all the friends went to the party wearing a","Surprisingly, all the friends went to the party wearing a", dress,0.035486236,9.271596, black,0.055918746,0.03445054,9.008881,False
+C009,meta-llama/Llama-3.2-1B,"Yesterday, Ruth cleaned the apartment with a","Surprisingly, Ruth cleaned the apartment with a", new,0.03238438,9.073351, tooth,0.047046367,0.0073284106,9.0112705,False
+C010,meta-llama/Llama-3.2-1B,"Yesterday, Jake washed the","Surprisingly, Jake washed the", dishes,0.14486359,7.8529525, dishes,0.23728979,0.23728979,8.213366,True
+C011,meta-llama/Llama-3.2-1B,"Yesterday, Anne summarized the lecture in a","Surprisingly, Anne summarized the lecture in a", post,0.1781179,6.77527, way,0.12773165,0.010004717,7.096019,False
+C012,meta-llama/Llama-3.2-1B,"Yesterday, the neighbors' cute rabbit ate a","Surprisingly, the neighbors' cute rabbit ate a", whole,0.05208653,8.567888, lot,0.20689853,0.06510351,7.6612787,False
+C014,meta-llama/Llama-3.2-1B,"Yesterday, Ethen put his clothes in the","Surprisingly, Ethen put his clothes in the", washing,0.16745108,4.7124605, laundry,0.14073986,0.10296747,5.9522543,False
+C015,meta-llama/Llama-3.2-1B,"Yesterday, the carpenter fixed the","Surprisingly, the carpenter fixed the", door,0.06899347,9.397243, door,0.07570809,0.07570809,9.238029,True
+C016,meta-llama/Llama-3.2-1B,"Yesterday, Tamara flew to London on a","Surprisingly, Tamara flew to London on a", private,0.109754525,7.822843, Friday,0.06674366,0.034626156,7.7218485,False
+C017,meta-llama/Llama-3.2-1B,"Yesterday, the birthday girl celebrated with a bottle of","Surprisingly, the birthday girl celebrated with a bottle of", champagne,0.19692282,6.7585464, wine,0.18786964,0.16069342,7.202421,False
+C018,meta-llama/Llama-3.2-1B,"Yesterday, the tall lifeguard came to the beach with a","Surprisingly, the tall lifeguard came to the beach with a", big,0.06377292,9.270435, very,0.032207225,0.01953467,10.117018,False
+C020,meta-llama/Llama-3.2-1B,"Yesterday, the hardworking farmer planted a","Surprisingly, the hardworking farmer planted a", new,0.13094532,7.7320933, few,0.051926617,0.015111507,8.740977,False
+C021,meta-llama/Llama-3.2-1B,"Yesterday, all the swimmers arrived at the pool wearing a","Surprisingly, all the swimmers arrived at the pool wearing a", new,0.03883237,8.625702, swims,0.053407602,0.0083193,8.843191,False
+C022,meta-llama/Llama-3.2-1B,"Yesterday, Alex cut the watermelon using a","Surprisingly, Alex cut the watermelon using a", knife,0.09728864,8.4841175, knife,0.15896519,0.15896519,8.046862,True
+C023,meta-llama/Llama-3.2-1B,"Yesterday, the guests at the French restaurant ordered","Surprisingly, the guests at the French restaurant ordered", a,0.24828362,6.8506274, the,0.1552843,0.10840592,7.6393166,False
+C024,meta-llama/Llama-3.2-1B,"Yesterday, the scary lioness in the zoo ate a","Surprisingly, the scary lioness in the zoo ate a", baby,0.08938164,8.28191, baby,0.04866287,0.04866287,8.997966,True
+C025,meta-llama/Llama-3.2-1B,"Yesterday, Maya burned the","Surprisingly, Maya burned the", house,0.03359322,10.970961, first,0.023177668,0.011837996,10.812837,False
+C026,meta-llama/Llama-3.2-1B,"Yesterday, Clara's uncle painted a","Surprisingly, Clara's uncle painted a", picture,0.11981774,7.6446204, picture,0.12872018,0.12872018,8.135619,True
+C027,meta-llama/Llama-3.2-1B,"Yesterday, Sabrina went on vacation in","Surprisingly, Sabrina went on vacation in", the,0.11750424,7.7849035, the,0.1503924,0.1503924,7.644244,True
+C028,meta-llama/Llama-3.2-1B,"Yesterday, Adam poured the coffee into the","Surprisingly, Adam poured the coffee into the", pot,0.06971658,8.015638, cup,0.082017064,0.054635145,8.637604,False
+C029,meta-llama/Llama-3.2-1B,"Yesterday, the basketball coach carried a bottle of","Surprisingly, the basketball coach carried a bottle of", water,0.2507026,7.2385283, water,0.13366945,0.13366945,8.184202,True
+C030,meta-llama/Llama-3.2-1B,"Yesterday, Mark wrote a poem about","Surprisingly, Mark wrote a poem about", the,0.20249534,8.2347555, the,0.15112814,0.15112814,8.743551,True
+C031,meta-llama/Llama-3.2-1B,"Yesterday, the professor wrote on the board with a","Surprisingly, the professor wrote on the board with a", marker,0.09407308,8.2183695, marker,0.10263793,0.10263793,7.7032323,True
+C032,meta-llama/Llama-3.2-1B,"Yesterday, the fisherman caught a large","Surprisingly, the fisherman caught a large", fish,0.119312815,7.738095, fish,0.0733637,0.0733637,8.210511,True

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment / Secrets
+.env
+.env.*
+
+# R
+.RData
+.Rhistory
+.Rproj.user/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Oversized file (>100 MB GitHub limit; hosted on OSF)
+cloze_provo_LLAMA3_8B.csv
