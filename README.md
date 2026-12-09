@@ -26,6 +26,12 @@ Mirative markers (e.g., *"surprisingly"*) explicitly signal a violation of expec
 ### 3. Supplementary — Common Sense & Vocabulary Controls (`Supp - Common sense & Vocabulary/`)
 - Evaluates adversarial single-token framing effects on *Com2Sense* alongside a lexical vocabulary control across `Llama-3/3.1-8B-Instruct`, `GPT-3.5`, `GPT-4`, and `GPT-4o`.
 
+## Conference Poster (COSYNE)
+
+[Download Full-Resolution COSYNE Poster (PDF)](poster/COSYNE_Poster_Menashe_et_al.pdf)
+
+[![COSYNE Conference Poster](figures/cosyne_poster_preview.png)](poster/COSYNE_Poster_Menashe_et_al.pdf)
+
 ## Repository Structure
 
 ```text
@@ -35,7 +41,8 @@ Mirative markers (e.g., *"surprisingly"*) explicitly signal a violation of expec
 │   └── Supplementary analysis - all markers/ # 46-marker follow-up scripts + data
 ├── Part 2 - Mirative polarity selection/ # 1,000-pair benchmark, ablations, & bias diagnostics
 ├── Supp - Common sense & Vocabulary/     # Com2Sense framing & vocabulary control experiments
-└── figures/                              # Publication figures (Fig. 1–3)
+├── poster/                               # COSYNE conference poster (PDF)
+└── figures/                              # Publication figures (Fig. 1–3) & poster preview
 ```
 
 > **Note on large files:** `Part 1 - Sentence completion/Provo sentence/data/cloze_provo_LLAMA3_8B.csv` (~180 MB) is omitted from this repository due to GitHub's 100 MB file-size limit and is available in full on [OSF](https://osf.io/qf9gs/overview).
